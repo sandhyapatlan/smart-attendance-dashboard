@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Attendance Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Login Page -->
+<div class="login-container" id="login-page">
+  <h2>Smart Attendance System</h2>
+  <form id="loginForm">
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+  </form>
+  <p id="error" style="color:red;"></p>
+</div>
+
+<!-- Dashboard Page -->
+<div class="dashboard-container" id="dashboard-page" style="display:none;">
+  <h2>Attendance Dashboard</h2>
+  <div class="top-bar">
+    <p id="currentDate"></p>
+    <input type="date" id="datePicker">
+  </div>
+
+  <table id="attendance-table">
+    <thead>
+      <tr>
+        <th>Profile</th>
+        <th>Roll No</th>
+        <th>Student Name</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- JS populates students -->
+    </tbody>
+  </table>
+
+  <div id="summary">
+    <p>Total Present: <span id="totalPresent">0</span></p>
+    <p>Total Absent: <span id="totalAbsent">0</span></p>
+    <p>Total Late: <span id="totalLate">0</span></p>
+  </div>
+
+  <div class="buttons">
+    <button id="resetBtn" class="yellow-btn">Reset Attendance</button>
+    <button id="logoutBtn" class="red-btn">Logout</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

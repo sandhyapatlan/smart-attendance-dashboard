@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin:0;
+}
+
+.login-container, .dashboard-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 700px;
+}
+
+input[type="text"], input[type="password"], input[type="date"] {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.green-btn { background-color: #4CAF50; color: white; }
+.green-btn:hover { background-color: #45a049; }
+
+.red-btn { background-color: #f44336; color: white; }
+.red-btn:hover { background-color: #da190b; }
+
+.yellow-btn { background-color: #f0ad4e; color: white; }
+.yellow-btn:hover { background-color: #ec971f; }
+
+#attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+#attendance-table th, #attendance-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+#attendance-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+tr.present-row { background-color: #d4edda; } /* green */
+tr.absent-row { background-color: #f8d7da; }  /* red */
+tr.late-row { background-color: #fff3cd; }    /* orange/yellow */
+
+.status.absent { color: red; font-weight: bold; }
+.status.present { color: green; font-weight: bold; }
+.status.late { color: orange; font-weight: bold; }
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.top-bar {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+#summary {
+  display:flex;
+  justify-content: space-around;
+  font-weight:bold;
+  margin-bottom: 15px;
+}
